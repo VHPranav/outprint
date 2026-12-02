@@ -625,6 +625,8 @@ export const products: Product[] = [
     useCases: ["Corporate & Office", "Events & Weddings"],
     images: [
       "/images/products/vinyl-outdoor-banners.webp",
+      "/images/products/vinyl-outdoor-banners-2.webp",
+      "/images/products/vinyl-outdoor-banners-3.webp",
     ],
     seo: {
       title: "Custom Vinyl Outdoor Banners | Outprint",
@@ -670,6 +672,8 @@ export const products: Product[] = [
     useCases: ["Events & Weddings", "Corporate & Office"],
     images: [
       "/images/products/mesh-windproof-banners.webp",
+      "/images/products/mesh-windproof-banners-2.webp",
+      "/images/products/mesh-windproof-banners-3.webp",
     ],
     needsManualSourcing: true,
     seo: {
@@ -713,6 +717,8 @@ export const products: Product[] = [
     useCases: ["Corporate & Office", "Events & Weddings"],
     images: [
       "/images/products/retractable-banner-stands.webp",
+      "/images/products/retractable-banner-stands-2.webp",
+      "/images/products/retractable-banner-stands-3.webp",
     ],
     needsManualSourcing: true,
     seo: {
@@ -5411,7 +5417,7 @@ export const products: Product[] = [
         presets: [
           {
             label: "2\" x 5.5\" Ticket",
-            valueInInches: 2,
+            valueInInches: 2, 
           },
           {
             label: "3.5\" x 8.5\" Voucher",
@@ -5483,6 +5489,8 @@ export const products: Product[] = [
     ],
     images: [
       "/images/products/roll-up-banner-85x200cm.webp",
+      "/images/products/roll-up-banner-85x200cm-2.webp",
+      "/images/products/roll-up-banner-85x200cm-3.webp",
     ],
     needsManualSourcing: true,
     seo: {
@@ -5560,6 +5568,8 @@ export const products: Product[] = [
     ],
     images: [
       "/images/products/premium-roll-up-banner.webp",
+      "/images/products/premium-roll-up-banner-2.webp",
+      "/images/products/premium-roll-up-banner-3.webp",
     ],
     needsManualSourcing: true,
     seo: {
@@ -5636,6 +5646,8 @@ export const products: Product[] = [
     ],
     images: [
       "/images/products/custom-printed-banners.webp",
+      "/images/products/custom-printed-banners-2.webp",
+      "/images/products/custom-printed-banners-3.webp",
     ],
     needsManualSourcing: true,
     seo: {
@@ -5720,6 +5732,8 @@ export const products: Product[] = [
     ],
     images: [
       "/images/products/backdrop-banner.webp",
+      "/images/products/backdrop-banner-2.webp",
+      "/images/products/backdrop-banner-3.webp",
     ],
     needsManualSourcing: true,
     seo: {
@@ -5800,6 +5814,7 @@ export const products: Product[] = [
     ],
     images: [
       "/images/products/5mm-foam-board-panel.webp",
+      "/images/products/5mm-foam-board-panel-2.webp",
     ],
     seo: {
       title: "5mm Foam Board Panel | Outprint",
@@ -5879,6 +5894,7 @@ export const products: Product[] = [
     ],
     images: [
       "/images/products/10mm-foam-board-panel.webp",
+      "/images/products/10mm-foam-board-panel-2.webp",
     ],
     seo: {
       title: "10mm Foam Board Panel | Outprint",
@@ -5958,6 +5974,8 @@ export const products: Product[] = [
     ],
     images: [
       "/images/products/large-stickers.webp",
+      "/images/products/large-stickers-2.webp",
+      "/images/products/large-stickers-3.webp",
     ],
     seo: {
       title: "Large Stickers | Outprint",
@@ -6050,6 +6068,7 @@ export const products: Product[] = [
     ],
     images: [
       "/images/products/large-posters.webp",
+      "/images/products/large-posters-2.webp",
     ],
     seo: {
       title: "Large Posters | Outprint",
@@ -6130,6 +6149,8 @@ export const products: Product[] = [
     ],
     images: [
       "/images/products/rolled-canvas-print.webp",
+      "/images/products/rolled-canvas-print-2.webp",
+      "/images/products/rolled-canvas-print-3.webp",
     ],
     seo: {
       title: "Rolled Canvas Print | Outprint",
@@ -6203,6 +6224,8 @@ export const products: Product[] = [
     ],
     images: [
       "/images/products/stretched-canvas-print.webp",
+      "/images/products/stretched-canvas-print-2.webp",
+      "/images/products/stretched-canvas-print-3.webp",
     ],
     seo: {
       title: "Stretched Canvas Print | Outprint",
@@ -6281,6 +6304,8 @@ export const products: Product[] = [
     ],
     images: [
       "/images/products/classic-framed-canvas.webp",
+      "/images/products/classic-framed-canvas-2.webp",
+      "/images/products/classic-framed-canvas-3.webp",
     ],
     seo: {
       title: "Classic Framed Canvas | Outprint",
@@ -6359,6 +6384,8 @@ export const products: Product[] = [
     ],
     images: [
       "/images/products/pop-up-banner-hardcase-straight.webp",
+      "/images/products/pop-up-banner-hardcase-straight-2.webp",
+      "/images/products/pop-up-banner-hardcase-straight-3.webp",
     ],
     needsManualSourcing: true,
     seo: {
@@ -6430,6 +6457,7 @@ export const products: Product[] = [
     ],
     images: [
       "/images/products/spring-a-board.webp",
+      "/images/products/spring-a-board-2.webp",
     ],
     seo: {
       title: "Spring A-Board | Outprint",
@@ -6496,6 +6524,7 @@ export const products: Product[] = [
     ],
     images: [
       "/images/products/sail-flag.webp",
+      "/images/products/sail-flag-2.webp",
     ],
     seo: {
       title: "Sail Flag | Outprint",

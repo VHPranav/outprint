@@ -17,6 +17,12 @@ interface CategoryPageProps {
   params: { slug: string };
 }
 
+// Standalone top-level categories that should also be listed in another
+// category's "Browse" sidebar (mirrors how the nav menu surfaces them).
+const EXTRA_BROWSE_CATEGORY_IDS: Record<string, string[]> = {
+  "cat-large-prints": ["cat-banners"],
+};
+
 export function generateStaticParams() {
   return categories.map((category) => ({ slug: category.slug }));
 }
@@ -63,7 +69,11 @@ export default function CategoryPage({ params }: CategoryPageProps) {
   // Sidebar shows this category's subcategories; inside a leaf category it shows
   // its siblings instead, with the current one highlighted.
   const parent = ancestors.length > 1 ? ancestors[ancestors.length - 2] : undefined;
-  const sidebarItems = subcategories.length > 0 ? subcategories : parent ? getSubcategories(parent.id) : [];
+  const extraBrowseItems = (EXTRA_BROWSE_CATEGORY_IDS[category.id] ?? [])
+    .map((id) => categories.find((c) => c.id === id))
+    .filter((c): c is NonNullable<typeof c> => Boolean(c));
+  const sidebarItems =
+    subcategories.length > 0 ? [...subcategories, ...extraBrowseItems] : parent ? getSubcategories(parent.id) : [];
   const sidebarHeading = subcategories.length > 0 ? `Browse ${category.name}` : parent ? `More in ${parent.name}` : "";
 
   const breadcrumbItems = ancestors.map((c) => ({

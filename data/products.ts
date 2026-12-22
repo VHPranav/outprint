@@ -5567,9 +5567,9 @@ export const products: Product[] = [
       "Events & Weddings",
     ],
     images: [
+      "/images/products/premium-roll-up-banner-3.webp",
       "/images/products/premium-roll-up-banner.webp",
       "/images/products/premium-roll-up-banner-2.webp",
-      "/images/products/premium-roll-up-banner-3.webp",
     ],
     needsManualSourcing: true,
     seo: {
@@ -5813,8 +5813,8 @@ export const products: Product[] = [
       "Events & Weddings",
     ],
     images: [
-      "/images/products/5mm-foam-board-panel.webp",
       "/images/products/5mm-foam-board-panel-2.webp",
+      "/images/products/5mm-foam-board-panel.webp",
     ],
     seo: {
       title: "5mm Foam Board Panel | Outprint",
@@ -5893,8 +5893,8 @@ export const products: Product[] = [
       "Events & Weddings",
     ],
     images: [
-      "/images/products/10mm-foam-board-panel.webp",
       "/images/products/10mm-foam-board-panel-2.webp",
+      "/images/products/10mm-foam-board-panel.webp",
     ],
     seo: {
       title: "10mm Foam Board Panel | Outprint",
@@ -6148,8 +6148,8 @@ export const products: Product[] = [
       "Events & Weddings",
     ],
     images: [
-      "/images/products/rolled-canvas-print.webp",
       "/images/products/rolled-canvas-print-2.webp",
+      "/images/products/rolled-canvas-print.webp",
       "/images/products/rolled-canvas-print-3.webp",
     ],
     seo: {
@@ -6523,8 +6523,8 @@ export const products: Product[] = [
       "Events & Weddings",
     ],
     images: [
-      "/images/products/sail-flag.webp",
       "/images/products/sail-flag-2.webp",
+      "/images/products/sail-flag.webp",
     ],
     seo: {
       title: "Sail Flag | Outprint",
@@ -6608,7 +6608,8 @@ export const products: Product[] = [
       "Events & Weddings",
     ],
     images: [
-      "/images/products/custom-table-cloth.webp",
+      "/images/products/Custom Table Cloth 1.webp",
+      "/images/products/Custom Table Cloth.webp",
     ],
     seo: {
       title: "Custom Table Cloth | Outprint",
